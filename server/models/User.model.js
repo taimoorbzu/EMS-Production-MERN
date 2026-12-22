@@ -10,8 +10,8 @@ const userSchema = new mongoose.Schema({
         lowercase: true,
         trim: true,
         validate: {
-            validator: function (v) {
-                return validator.isEmail(v);
+            validator: function (value) {
+                return validator.isEmail(value);
             },
             message: "Please enter a valid email address"
         }
